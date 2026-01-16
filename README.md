@@ -1,0 +1,1 @@
+This README was created by a user through the chat interface (Open Web UI), using the model (ChatGPT) which utilized the GitHub MCP server — demonstrating end-to-end integration.
